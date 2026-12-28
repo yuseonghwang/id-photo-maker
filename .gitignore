@@ -1,0 +1,8 @@
+# 테스트 실행 결과물
+tests/e2e_result.json
+
+# 파이썬 캐시 · OS 파일
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

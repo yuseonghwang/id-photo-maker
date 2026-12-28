@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>증명사진 규격 맞춤기 · 반명함·여권 사진 크기와 용량 줄이기 (무료)</title>
+<meta name="description" content="반명함(3×4cm)·여권(3.5×4.5cm)·운전면허·비자(5×5cm) 규격에 사진을 딱 맞게 자르고, 밝기·대비·배경 흰색 보정과 함께 200KB·100KB 이하로 용량을 줄여 JPG·PNG로 저장하는 무료 웹툴. 사진은 서버로 전송되지 않고 내 브라우저 안에서만 처리됩니다.">
+<meta name="keywords" content="증명사진 규격, 증명사진 크기, 반명함 사진, 여권 사진 규격, 운전면허 사진, 비자 사진, 증명사진 용량 줄이기, 사진 크기 변경, 증명사진 만들기, 무료 증명사진">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#f4f6fb">
+<link rel="canonical" href="https://yuseonghwang.github.io/id-photo-maker/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yuseonghwang.github.io/id-photo-maker/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="증명사진 규격 맞춤기">
+<meta property="og:title" content="증명사진 규격 맞춤기 · 반명함·여권 사진 크기와 용량 줄이기 (무료)">
+<meta property="og:description" content="반명함·여권·운전면허·비자 규격에 사진을 맞추고, 밝기·배경 보정과 용량 제한(200KB·100KB 이하)까지 한 번에. 브라우저 안에서만 처리되는 무료 도구.">
+<meta property="og:image" content="https://yuseonghwang.github.io/id-photo-maker/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="증명사진 규격 맞춤기 — 사진은 내 브라우저 안에서만 처리됩니다">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="증명사진 규격 맞춤기 · 반명함·여권 사진 크기와 용량 줄이기">
+<meta name="twitter:description" content="반명함·여권·운전면허·비자 규격에 사진을 맞추고, 용량은 200KB·100KB 이하로 자동 조절. 설치·가입 없이 브라우저에서만.">
+<meta name="twitter:image" content="https://yuseonghwang.github.io/id-photo-maker/og-image.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a5bd8'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle'%3E%F0%9F%93%B8%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "증명사진 규격 맞춤기",
+  "description": "반명함(3×4cm)·여권(3.5×4.5cm)·운전면허·비자(5×5cm) 규격에 사진을 맞추고, 밝기·대비·배경 보정과 파일 용량 제한(500/300/200/100KB 이하)을 적용해 JPG·PNG로 저장하는 무료 웹툴. 모든 처리는 브라우저 안에서만 이뤄지고 사진은 외부 서버로 전송되지 않는다.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "웹 브라우저 (크롬, 엣지, 파이어폭스, 사파리, 삼성 인터넷)",
+  "browserRequirements": "JavaScript와 HTML5 Canvas를 지원하는 최신 브라우저",
+  "inLanguage": "ko",
+  "isAccessibleForFree": true,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "featureList": [
+    "반명함판·이력서용(3×4cm, 354×472px) 프리셋",
+    "여권·신분증용(3.5×4.5cm, 413×531px) 프리셋",
+    "운전면허증용(3.5×4.5cm, 413×531px) 프리셋",
+    "비자·정사각형(5×5cm, 600×600px) 프리셋",
+    "직접 비율·픽셀 입력(100~1200px)",
+    "드래그·슬라이더 확대/위치 이동과 정수리·눈높이 가이드선",
+    "밝기·대비 보정과 배경 흰색 톤 정리",
+    "목표 용량(500/300/200/100KB 이하)에 맞춘 JPG 품질 자동 조절",
+    "SNS·서버 전송 없는 100% 브라우저 내 처리"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "증명사진 규격은 몇 픽셀로 저장해야 하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "300dpi 기준으로 반명함판·이력서용은 3×4cm(354×472px), 여권·신분증·운전면허증용은 3.5×4.5cm(413×531px), 비자·정사각형은 5×5cm(600×600px)입니다. 접수처에서 픽셀 기준을 따로 안내했다면 '직접 입력'에서 가로·세로 픽셀을 넣으면 됩니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "사진이 서버로 전송되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 사진 불러오기, 자르기, 보정, 용량 줄이기, 저장까지 모두 브라우저 안(HTML5 Canvas)에서만 처리됩니다. 외부 서버나 유료 API로 사진이 전송되지 않으며, 인터넷을 끊고 열어도 동작합니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "파일 용량 제한은 어떻게 맞춰지나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "500/300/200/100KB 이하 중 고르면 JPG 품질을 0.95부터 0.10까지 자동으로 조절해 제한 용량 이하가 되는 가장 높은 품질을 찾아 저장합니다. PNG는 무손실 형식이라 품질 조절이 없어 용량 제한이 적용되지 않으므로, 제한이 있는 곳에는 JPG로 저장하세요." }
+    },
+    {
+      "@type": "Question",
+      "name": "가이드선이 저장된 사진에도 들어가나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "아니요. 정수리·눈높이 가이드선은 미리보기 위 별도 레이어에만 그려지며, 저장되는 JPG·PNG 파일에는 포함되지 않습니다." }
+    },
+    {
+      "@type": "Question",
+      "name": "배경 흰색 보정은 어떻게 동작하나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "사진 위쪽 가장자리의 배경색을 기준으로, 테두리와 이어진 비슷한 색 영역을 찾아 밝은 흰색 톤으로 바꿔 줍니다. 단색·그라데이션 배경 사진에서 잘 동작하며, 배경이 복잡하거나 얼굴색과 비슷하면 일부만 정리될 수 있습니다." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">📸</span>
+      <div class="brand-text">
+        <h1 class="brand-title">증명사진 규격 맞춤기</h1>
+        <p class="brand-sub">반명함 · 여권 · 운전면허 · 비자 규격에 딱 맞게 자르고, 용량까지 줄여요</p>
+      </div>
+    </div>
+    <p class="privacy-badge" id="privacyBadge" role="note">
+      <span aria-hidden="true">🔒</span>
+      <span>모든 사진은 내 브라우저 안에서만 처리되며 외부 서버로 전송되지 않습니다</span>
+    </p>
+  </div>
+</header>
+
+<main class="wrap layout">
+  <section class="stage-col" aria-label="미리보기">
+    <div class="card stage-card">
+      <div class="card-head">
+        <h2>미리보기</h2>
+        <label class="switch" for="guideToggle">
+          <input type="checkbox" id="guideToggle" checked>
+          <span class="switch-ui" aria-hidden="true"></span>
+          <span>가이드선 보기</span>
+        </label>
+      </div>
+
+      <div class="stage">
+        <div class="canvas-wrap" id="canvasWrap">
+          <div class="empty" id="emptyState">
+            <span class="empty-icon" aria-hidden="true">🖼️</span>
+            <strong>아직 사진이 없어요</strong>
+            <span>내 사진을 불러오거나<br>샘플 인물로 먼저 체험해 보세요.</span>
+          </div>
+          <canvas id="previewCanvas" width="354" height="472" aria-label="증명사진 미리보기"></canvas>
+          <canvas id="guideCanvas" width="354" height="472" aria-hidden="true"></canvas>
+        </div>
+      </div>
+
+      <p class="guide-note">
+        <span class="dot gold" aria-hidden="true"></span>정수리 위치
+        <span class="dot cyan" aria-hidden="true"></span>눈높이 위치
+        <span class="sep">·</span>
+        가이드선은 저장 파일에 포함되지 않아요.
+      </p>
+
+      <div class="spec-strip">
+        <div class="spec">
+          <span class="spec-label">출력 규격</span>
+          <strong id="outRes">354 × 472 px</strong>
+          <span class="spec-sub" id="outCm">3 × 4 cm (300dpi 기준)</span>
+        </div>
+        <div class="spec">
+          <span class="spec-label">예상 용량</span>
+          <strong id="outSize">–</strong>
+          <span class="spec-sub" id="outQuality">사진을 불러오면 계산돼요</span>
+        </div>
+      </div>
+
+      <div class="limit-status">
+        <span class="badge neutral" id="limitBadge">용량 제한 없음</span>
+        <span class="png-warn" id="pngWarn" hidden></span>
+      </div>
+
+      <div class="download-row">
+        <button type="button" class="btn btn-primary" id="downloadJpg" disabled>
+          <span aria-hidden="true">⬇</span> JPG로 저장
+        </button>
+        <button type="button" class="btn btn-ghost" id="downloadPng" disabled>
+          <span aria-hidden="true">⬇</span> PNG로 저장
+        </button>
+      </div>
+      <p class="download-note" id="downloadNote">용량 제한을 고르면 JPG 품질을 자동으로 맞춰 저장해요. PNG는 품질 조절이 없는 무손실 형식이에요.</p>
+    </div>
+  </section>
+
+  <section class="controls-col" aria-label="설정">
+
+    <!-- 1. 사진 불러오기 -->
+    <div class="card step-card">
+      <div class="step-head"><span class="step-no">1</span><h2>사진 불러오기</h2></div>
+      <div class="upload-row">
+        <label class="btn btn-primary file-btn" for="fileInput">
+          <span aria-hidden="true">📁</span> 내 사진 불러오기
+        </label>
+        <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" hidden>
+        <button type="button" class="btn btn-ghost" id="sampleBtn">
+          <span aria-hidden="true">🧑</span> 샘플 인물로 체험
+        </button>
+      </div>
+      <p class="muted small">JPG · PNG · WEBP (30MB 이하). 사진은 서버로 올라가지 않고 브라우저 안에서만 열려요.</p>
+      <p class="file-name" id="fileName">아직 사진을 불러오지 않았어요</p>
+      <p class="msg error" id="loadMsg" role="alert" hidden></p>
+    </div>
+
+    <!-- 2. 규격 선택 -->
+    <div class="card step-card">
+      <div class="step-head"><span class="step-no">2</span><h2>규격 선택</h2></div>
+      <div class="preset-grid" id="presetGrid" role="group" aria-label="증명사진 규격 프리셋">
+        <button type="button" class="preset-btn" data-preset="half" aria-pressed="true">
+          <span class="preset-name">반명함판 · 이력서용</span>
+          <span class="preset-spec">3 × 4 cm</span>
+          <span class="preset-px">354 × 472 px</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="passport" aria-pressed="false">
+          <span class="preset-name">여권 · 신분증용</span>
+          <span class="preset-spec">3.5 × 4.5 cm</span>
+          <span class="preset-px">413 × 531 px</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="driver" aria-pressed="false">
+          <span class="preset-name">운전면허증용</span>
+          <span class="preset-spec">3.5 × 4.5 cm</span>
+          <span class="preset-px">413 × 531 px</span>
+        </button>
+        <button type="button" class="preset-btn" data-preset="visa" aria-pressed="false">
+          <span class="preset-name">비자 · 정사각형</span>
+          <span class="preset-spec">5 × 5 cm</span>
+          <span class="preset-px">600 × 600 px</span>
+        </button>
+        <button type="button" class="preset-btn preset-custom" data-preset="custom" aria-pressed="false">
+          <span class="preset-name">사용자 직접 입력</span>
+          <span class="preset-spec">비율 · 픽셀 직접 설정</span>
+          <span class="preset-px">100 ~ 1200 px</span>
+        </button>
+      </div>
+      <div class="custom-box" id="customBox" hidden>
+        <label class="field" for="customW">
+          <span>가로 (px)</span>
+          <input type="number" id="customW" min="100" max="1200" step="1" value="413" inputmode="numeric">
+        </label>
+        <span class="times" aria-hidden="true">×</span>
+        <label class="field" for="customH">
+          <span>세로 (px)</span>
+          <input type="number" id="customH" min="100" max="1200" step="1" value="531" inputmode="numeric">
+        </label>
+        <p class="muted small custom-hint" id="customHint">300dpi 기준 약 3.5 × 4.5 cm</p>
+      </div>
+      <p class="msg error" id="customMsg" role="alert" hidden></p>
+    </div>
+
+    <!-- 3. 확대·위치 -->
+    <div class="card step-card">
+      <div class="step-head"><span class="step-no">3</span><h2>확대 · 위치 맞추기</h2></div>
+      <label class="range-field" for="zoom">
+        <span class="range-label"><span>확대</span><output id="zoomOut" for="zoom">100%</output></span>
+        <input type="range" id="zoom" min="100" max="400" step="1" value="100">
+      </label>
+      <label class="range-field" for="panX">
+        <span class="range-label"><span>가로 위치</span><output id="panXOut" for="panX">0</output></span>
+        <input type="range" id="panX" min="-100" max="100" step="1" value="0">
+      </label>
+      <label class="range-field" for="panY">
+        <span class="range-label"><span>세로 위치</span><output id="panYOut" for="panY">0</output></span>
+        <input type="range" id="panY" min="-100" max="100" step="1" value="0">
+      </label>
+      <div class="inline-actions">
+        <button type="button" class="btn btn-small" id="resetFraming">처음 위치로</button>
+        <span class="muted small">사진을 마우스로 끌어서(drag) 옮길 수도 있어요. 확대할수록 위치를 더 넓게 조절할 수 있어요.</span>
+      </div>
+    </div>
+
+    <!-- 4. 보정 -->
+    <div class="card step-card">
+      <div class="step-head"><span class="step-no">4</span><h2>밝기 · 대비 · 배경 보정</h2></div>
+      <label class="range-field" for="brightness">
+        <span class="range-label"><span>밝기</span><output id="brightOut" for="brightness">0</output></span>
+        <input type="range" id="brightness" min="-50" max="50" step="1" value="0">
+      </label>
+      <label class="range-field" for="contrast">
+        <span class="range-label"><span>대비</span><output id="contrastOut" for="contrast">0</output></span>
+        <input type="range" id="contrast" min="-50" max="50" step="1" value="0">
+      </label>
+      <div class="segment" role="radiogroup" aria-label="배경 톤 보정">
+        <button type="button" class="seg-btn" data-bg="keep" role="radio" aria-checked="true">원본 유지</button>
+        <button type="button" class="seg-btn" data-bg="white" role="radio" aria-checked="false">밝은 흰색 톤 정리</button>
+      </div>
+      <p class="muted small">배경 톤 정리는 사진 가장자리의 배경색을 감지해, 테두리와 이어진 배경을 밝은 흰색 톤으로 정리해요. 배경이 복잡하거나 얼굴색과 비슷하면 일부만 정리될 수 있어요.</p>
+      <div class="inline-actions">
+        <button type="button" class="btn btn-small" id="resetAdjust">보정 초기화</button>
+      </div>
+    </div>
+
+    <!-- 5. 용량 제한 -->
+    <div class="card step-card">
+      <div class="step-head"><span class="step-no">5</span><h2>파일 용량 제한</h2></div>
+      <div class="segment segment-wrap" role="radiogroup" aria-label="목표 파일 용량">
+        <button type="button" class="seg-btn" data-limit="0" role="radio" aria-checked="false">제한 없음</button>
+        <button type="button" class="seg-btn" data-limit="500" role="radio" aria-checked="false">500KB 이하</button>
+        <button type="button" class="seg-btn" data-limit="300" role="radio" aria-checked="false">300KB 이하</button>
+        <button type="button" class="seg-btn" data-limit="200" role="radio" aria-checked="true">200KB 이하</button>
+        <button type="button" class="seg-btn" data-limit="100" role="radio" aria-checked="false">100KB 이하</button>
+      </div>
+      <p class="muted small">JPG 품질을 자동으로 조절해 제한 용량 이하로 맞춰요. (1KB = 1,024바이트 기준)</p>
+    </div>
+  </section>
+</main>
+
+<section class="wrap tips" aria-label="증명사진 규격 팁">
+  <div class="tip">
+    <h3>📐 규격은 접수처마다 달라요</h3>
+    <p>반명함(3×4cm)은 이력서·사원증, 여권·신분증·운전면허(3.5×4.5cm), 비자(5×5cm) 등 접수처 안내를 먼저 확인하고 고르세요. 픽셀로 안내받았다면 ‘직접 입력’에 그대로 넣으면 됩니다.</p>
+  </div>
+  <div class="tip">
+    <h3>🙂 얼굴은 가이드선에 맞춰요</h3>
+    <p>정수리(노란 선)를 위쪽 10% 부근, 눈높이(파란 선)를 45% 부근에 맞추면 머리 비율이 자연스러워요. 가이드선은 저장 파일에 들어가지 않습니다.</p>
+  </div>
+  <div class="tip">
+    <h3>📦 200KB·100KB 제한은 JPG로</h3>
+    <p>지원 사이트가 용량 제한을 두면 5단계에서 고르고 JPG로 저장하세요. JPG 품질을 0.95부터 자동으로 낮춰 가며 제한 이하가 되는 가장 높은 품질을 찾아 줍니다.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>모든 사진은 내 브라우저 안에서만 처리되며 외부 서버로 전송되지 않습니다.</strong></p>
+    <p class="muted small">설치·회원가입·광고 없이 무료로 쓰는 웹툴 · 결과물은 상업적 이용도 가능하지만, 접수처의 세부 규격(배경색·얼굴 비율 등)은 지원 전에 한 번 더 확인하세요.</p>
+  </div>
+</footer>
+
+<script src="js/presets.js"></script>
+<script src="js/sample.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
